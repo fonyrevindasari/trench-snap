@@ -7,9 +7,10 @@ A pixel-art browser game about photographing deep-sea animals. Drop a small subm
 1. Tap when the rope is straight to drop the submarine deeper.
 2. Move the viewfinder over an animal.
 3. Hold to focus, then release when the frame flashes green.
-4. Sell your prints and upgrade the hull, film, battery and lamp.
+4. Go deeper to raise the depth bonus, but rise before the battery drops below the red line, or some photos will be ruined.
+5. Sell your prints and upgrade the hull, film, battery and lamp.
 
-Keyboard: arrow keys to aim, Space to drop, focus and shoot.
+Keyboard: arrow keys to aim, Space to drop, focus and shoot, R to rise.
 
 ## Run it
 
